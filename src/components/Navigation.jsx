@@ -1,4 +1,4 @@
-import "./nav.style.css";
+import "../StatusSection/status.style.css";
 
 const Navigation = () => {
   return (
